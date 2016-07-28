@@ -1,18 +1,22 @@
 Welcome to the hlpr_perception wiki!
 
 # Installing perception nodes
+1. Follow the Kinect 2 installation tutorial [here](https://github.com/OpenKinect/libfreenect2/blob/master/README.md).
 
-2. Link the perception packages to your workspace, e.g.:
+2. Install missing packages.
+  - `sudo apt-get install ros-indigo-visualization-msgs`
+
+3. Link the perception packages to your workspace, e.g.:
    - `ln -s ~/software/HLP-R/hlpr_perception/ ~/vector_ws/src/`
 
-3. Build your workspace.
+4. Build your workspace.
    - `cd ~/vector_ws`
    - `catkin_make`
    
-4. Launch the segmentation node.
+5. Launch the segmentation node.
    - `roslaunch segmentation pc_seg.launch`
    
-5. In another window, launch the feature extraction node.
+6. In another window, launch the feature extraction node.
    - `roslaunch feature_extraction ft_ex.launch`
 
 # Parameters
