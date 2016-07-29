@@ -6,17 +6,26 @@ Welcome to the hlpr_perception wiki!
 2. Install missing packages.
   - `sudo apt-get install ros-indigo-visualization-msgs`
 
-3. Link the perception packages to your workspace, e.g.:
+3. Update PCL
+  - There is an issue with PCL and Boost being compiled under different c++ standards. To rebuild PCL from source:
+    - `cd ~/software`
+    - `git clone https://github.com/PointCloudLibrary/pcl.git`
+    - `cd pcl && mkdir build && cd build`
+    - `cmake ..`
+    - `make -j2`
+    - `sudo make -j2 install`
+
+4. Link the perception packages to your workspace, e.g.:
    - `ln -s ~/software/HLP-R/hlpr_perception/ ~/vector_ws/src/`
 
-4. Build your workspace.
+5. Build your workspace.
    - `cd ~/vector_ws`
    - `catkin_make`
    
-5. Launch the segmentation node.
+6. Launch the segmentation node.
    - `roslaunch segmentation pc_seg.launch`
    
-6. In another window, launch the feature extraction node.
+7. In another window, launch the feature extraction node.
    - `roslaunch feature_extraction ft_ex.launch`
 
 # Parameters
@@ -42,15 +51,4 @@ Welcome to the hlpr_perception wiki!
   * pr: set the freenect2 processor options 0,1,2 correspond to CPU, OPENCL, and OPENGL respectively (int)
   * fn: filter noise, warning slows things down (bool)
   * nv: no vizualization (bool)
-
-
-# Troubleshooting
-
-There is an issue with PCL and Boost being compiled under different c++ standards. If the segmentation node immediately exits, you may need to rebuild PCL from source:
-  - `cd ~/software`
-  - `git clone https://github.com/PointCloudLibrary/pcl.git`
-  - `cd pcl && mkdir build && cd build`
-  - `cmake ..`
-  - `make -j2`
-  - `sudo make -j2 install`
 
