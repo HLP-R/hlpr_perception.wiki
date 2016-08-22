@@ -1,7 +1,7 @@
 Welcome to the hlpr_perception wiki!
 
 # Installing perception nodes
-1. Follow the Kinect 2 installation tutorial [here](https://github.com/OpenKinect/libfreenect2/blob/master/README.md).
+1. Follow the Kinect 2 installation tutorial [here](https://github.com/OpenKinect/libfreenect2/blob/master/README.md). Follow all the required steps, **do NOT follow the steps to install CUDA!** This is an optional step that will have you download the wrong NVIDIA drivers, and will cause you to waste a day trying to figure out why your computer has locked you out. **DON'T DO IT!**
 
 2. Install missing packages.
   - `sudo apt-get install ros-indigo-visualization-msgs`
