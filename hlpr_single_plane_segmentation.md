@@ -1,1 +1,1 @@
-**hlpr_single_plane_segmentation ** is a segmentation node that uses RANSAC instead of MultiplaneSegmentation for plane segmentation. It is better at picking up short/small objects on the plane but trades off the efficiency from MultiplaneSegmentation. 
+**hlpr_single_plane_segmentation** is a segmentation node that uses RANSAC instead of MultiplaneSegmentation for plane segmentation. It is better at picking up short/small objects on the plane but trades off the efficiency from MultiplaneSegmentation. 
