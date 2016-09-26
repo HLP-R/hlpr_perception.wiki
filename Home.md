@@ -23,10 +23,10 @@ Welcome to the hlpr_perception wiki!
    - `catkin_make`
    
 6. Launch the segmentation node.
-   - `roslaunch segmentation pc_seg.launch`
+   - `roslaunch hlpr_segmentation pc_seg.launch` OR `roslaunch hlpr_nonplanar_segmentation nonplanar_seg.launch` 
    
 7. In another window, launch the feature extraction node.
-   - `roslaunch feature_extraction ft_ex.launch`
+   - `roslaunch hlpr_feature_extraction ft_ex.launch` OR `roslaunch hlpr_nonplanar_feature_extraction nonplanar_ft_ex.launch`
 
 # Parameters
 - You can set any parameters using the rosparam convention in your launch file. For an example, see `launch/hello_world.launch`.
