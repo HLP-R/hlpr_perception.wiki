@@ -23,7 +23,7 @@ Welcome to the hlpr_perception wiki!
    - `catkin_make`
    
 6. Launch the segmentation node.
-   - `roslaunch hlpr_segmentation pc_seg.launch` OR `roslaunch hlpr_nonplanar_segmentation nonplanar_seg.launch` 
+   - `roslaunch hlpr_segmentation pc_seg.launch` OR `roslaunch hlpr_nonplanar_segmentation nonplanar_seg.launch` OR `roslaunch hlpr_single_plane_segmentation hello_world.launch`
    
 7. In another window, launch the feature extraction node.
    - `roslaunch hlpr_feature_extraction ft_ex.launch` OR `roslaunch hlpr_nonplanar_feature_extraction nonplanar_ft_ex.launch`
