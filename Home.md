@@ -40,7 +40,7 @@ Welcome to the hlpr_perception wiki!
   * p: set whether to pre process the point cloud or not (boolean)
   * c: set color segmentation options, 0,1,2 correspond to none, rgb, hue
   * src: point cloud source options 0,1,2 correspond to ROS, OPENNI, and KinectV2 respectively (int).
-  * rt: name of the ros topic of the incoming poin cloud (string)
+  * rt: name of the ros topic of the incoming point cloud (string)
   * out: output options 0,1,2 corresponding to none, IRCP, ROS (int). IRCP support may not exist, exercise caution.
   * comm: Communication options 0,1,2 corresponding to none, IRCP, ROS (int). IRCP support may not exist, exercise caution.
   * b: set whether to display all bounding boxes or just the selected one (boolean)
