@@ -8,7 +8,7 @@ Welcome to the hlpr_perception wiki!
 
 3. Update PCL
   - There is an issue with PCL and Boost being compiled under different c++ standards. To rebuild PCL from source:
-    - `cd ~/software`
+    - `cd ~/Software`
     - `git clone https://github.com/PointCloudLibrary/pcl.git`
     - `cd pcl && mkdir build && cd build`
     - `cmake ..`
@@ -18,7 +18,7 @@ Welcome to the hlpr_perception wiki!
 4. Clone and link the perception packages to your workspace:
    - `cd ~/Software/HLP-R`
    - `git clone --recursive https://github.com/HLP-R/hlpr_perception.git`
-   - `ln -s ~/software/HLP-R/hlpr_perception/ ~/vector_ws/src/`
+   - `ln -s ~/Software/HLP-R/hlpr_perception/ ~/vector_ws/src/`
 
 5. Build your workspace.
    - `cd ~/vector_ws`
