@@ -15,7 +15,11 @@ Welcome to the hlpr_perception wiki!
     - `make -j2`
     - `sudo make -j2 install`
 
-4. Link the perception packages to your workspace, e.g.:
+
+
+4. Clone and link the perception packages to your workspace:
+   - `cd ~/Software`
+   - `git clone --recursive https://github.com/HLP-R/hlpr_perception.git`
    - `ln -s ~/software/HLP-R/hlpr_perception/ ~/vector_ws/src/`
 
 5. Build your workspace.
