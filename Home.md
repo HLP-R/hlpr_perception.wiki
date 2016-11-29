@@ -42,8 +42,8 @@ Welcome to the hlpr_perception wiki!
 - **hlpr_perception_msgs** defines the set of ROS messages to be used for communication along the perception pipeline so that modular packages can be used interchangeably. 
 - **hlpr_segmentation** is a segmentation node that uses PCL MultiplaneSegmentation for plane segmentation and output segmented clusters. It is optimized for fast processing but may not pick up short/small objects on a plane. 
 - **hlpr_nonplanar_segmentation** is a segmentation node that can do nonplanar segmentation. It can be used to segment objects in a scene that does not necessarily contain a tabletop. It is also fast but not good for small objects.
-- **hlpr_single_plane_segmentation** is a segmentation node that uses RANSAC instead of MultiplaneSegmentation for plane segmentation. It is better at picking up short/small objects on the plane but trades off the efficiency from MultiplaneSegmentation. 
-- **hlpr_feature_extraction** takes segmented clusters and outputs features extracted for each of the clusters. It currently only works with clusters published by **hlpr_segmentation**.
+- **hlpr_single_plane_segmentation** is a segmentation node that uses RANSAC instead of MultiplaneSegmentation for plane segmentation. It is better at picking up short/small objects on the plane but trades off the efficiency from MultiplaneSegmentation. Feature extraction has not been implemented for this segmentation yet.
+- **hlpr_feature_extraction** takes segmented clusters and outputs features extracted for each of the clusters. It currently ONLY works with clusters published by **hlpr_segmentation**.
 - **hlpr_nonplanar_feature_extraction** works with **hlpr_nonplanar_segmentation** and outputs corresponding features extracted from received clusters. 
 - **hlpr_object_labeling** and **hlpr_knowledge_retrieval** are example packages for recording object features, labelling objects in a scene as well as retrieving knowledge given a labelled object. Inspect the launch files for details about how to use these packages.
   
