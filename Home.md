@@ -28,11 +28,21 @@ Welcome to the hlpr_perception wiki!
    - `source ~/vector_ws/devel/setup.bash`
    
 7. Launch the segmentation node.
-   - `roslaunch hlpr_segmentation pc_seg.launch` OR `roslaunch hlpr_nonplanar_segmentation nonplanar_seg.launch` OR `roslaunch hlpr_single_plane_segmentation hello_world.launch`
+   - `roslaunch hlpr_segmentation pc_seg.launch` OR `roslaunch hlpr_nonplanar_segmentation nonplanar_seg.launch` OR `roslaunch hlpr_single_plane_segmentation hello_world.launch` (see below for how these packages differ from each other)
    
 8. In another window, launch the feature extraction node.
-   - `roslaunch hlpr_feature_extraction ft_ex.launch` OR `roslaunch hlpr_nonplanar_feature_extraction nonplanar_ft_ex.launch`
+   - `roslaunch hlpr_feature_extraction viz.launch` OR `roslaunch hlpr_nonplanar_feature_extraction nonplanar_ft_ex.launch` (see below for how these packages differ from each other)
 
+
+
+# Description of Packages
+- **hlpr_segmentation** is a segmentation node that uses PCL MultiplaneSegmentation for plane segmentation and output segmented clusters. It is optimized for fast processing but may not pick up short/small objects on a plane. 
+- **hlpr_nonplanar_segmentation** is a segmentation node that can do nonplanar segmentation. It can be used to segment objects in a scene that does not necessarily contain a tabletop.
+- **hlpr_single_plane_segmentation** is a segmentation node that uses RANSAC instead of MultiplaneSegmentation for plane segmentation. It is better at picking up short/small objects on the plane but trades off the efficiency from MultiplaneSegmentation. 
+- **hlpr_feature_extraction** takes segmented clusters and outputs features extracted for each of the clusters. It currently only works with clusters published by **hlpr_segmentation**.
+- **hlpr_nonplanar_feature_extraction** works with **hlpr_nonplanar_segmentation** and outputs corresponding features extracted from received clusters. 
+- **hlpr_object_labeling** is a package provided for recording object features and labelling objects in a scene. Inspect the [launch files](https://github.com/HLP-R/hlpr_perception/tree/master/hlpr_object_labeling/launch) for details about how to use this package.
+  
 # Parameters
 - You can set any parameters using the rosparam convention in your launch file. For an example, see `launch/hello_world.launch`.
 - You can set any of the following parameters:
@@ -58,5 +68,4 @@ Welcome to the hlpr_perception wiki!
   * nv: no vizualization (bool)
 
 
-# Note
-**hlpr_single_plane_segmentation** is a segmentation node that uses RANSAC instead of MultiplaneSegmentation for plane segmentation. It is better at picking up short/small objects on the plane but trades off the efficiency from MultiplaneSegmentation. 
+
