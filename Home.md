@@ -1,5 +1,6 @@
 Welcome to the hlpr_perception wiki!
 
+
 # Installing perception nodes
 1. Follow the Kinect 2 installation tutorial [here](https://github.com/OpenKinect/libfreenect2/blob/master/README.md). Follow all the required steps, **do NOT follow the steps to install CUDA!** This is an optional step that will have you download the wrong NVIDIA drivers, and will cause you to waste a day trying to figure out why your computer has locked you out. **DON'T DO IT!**
 
@@ -33,6 +34,8 @@ Welcome to the hlpr_perception wiki!
 8. In another window, launch the feature extraction node.
    - `roslaunch hlpr_feature_extraction viz.launch` OR `roslaunch hlpr_nonplanar_feature_extraction nonplanar_ft_ex.launch` (see below for how these packages differ from each other)
 
+# Perception Pipeline
+![](https://github.com/HLP-R/hlpr_perception/blob/master/.pipeline.png?raw=true)
 
 
 # Description of Packages
