@@ -3,6 +3,7 @@ Welcome to the hlpr_perception wiki!
 
 # Installing perception nodes
 1. Follow the Kinect 2 installation tutorial [here](https://github.com/OpenKinect/libfreenect2/blob/master/README.md). Follow all the required steps, **do NOT follow the steps to install CUDA!** This is an optional step that will have you download the wrong NVIDIA drivers, and will cause you to waste a day trying to figure out why your computer has locked you out. **DON'T DO IT!**
+  - (still unstable) if you need CUDA for some reason, for example if you are using any deep learning techniques, follow the instructions [here](https://github.com/HLP-R/hlpr_perception/wiki/CUDA-Installation) first _before_ you do the Kinect2 installation, and then proceed with the Kinect2 installation instructions continuing to ignore their advice on CUDA
 
 2. Install missing packages.
   - `sudo apt-get install ros-indigo-visualization-msgs`
