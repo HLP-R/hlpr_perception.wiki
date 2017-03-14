@@ -31,10 +31,58 @@ echo "options nouveau modset=0" >> /etc/modprobe.d/blacklist-nouveau.conf
 ```
 
 Add this to your machine's driver list:
+
 `sudo update-initramfs -s`
 
-**All commands from this point fowa**
+**For all commands from this point forward we will be operating in a headless mode. Please print these instructions or pull them up on another machine**
 
 # Installing the drivers and CUDA
 
-Restart your computer. nothing should have changed, but the image of your login screen may look distorted with nouveau blacklisted and no current nVidia driver. Type `Alt`+`Ctrl`+`F1` to change to headless mode, and login with your usual username and password. 
+Restart your computer. nothing should have changed, but the image of your login screen may look distorted with nouveau blacklisted and no current nVidia driver. Type `Alt`+`Ctrl`+`F1` to change to headless mode. You should be presented with a tty terminal. Login with your usual username and password, and then navigate to the directory we created.
+
+`cd ~/Downlaods/nvidia_installers`
+
+Turn off display manager:
+
+`sudo service lightdm stop`
+
+***This is incredibly important. Building with `--no-opengl-files` is necessary for this to work as far as I have found***
+
+Run the driver script (where the asterisks should be the numbers of the driver in this folder; tab autocaomplete should find it):
+
+`sudo ./NVIDIA-Linux-x86_64-3**.**.run --no-opengl-files`
+
+Next install the toolkit:
+```
+sudo ./cuda-linux64-rel-*.*.**-********.run
+sudo ./cuda-sample-linux-*.*.**-********.run
+```
+
+Add your new environmental variables to your PATH and export them to your `.bashrc`:
+```
+export PATH=/usr/local/cuda-8.0/bin:$PATH
+export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH
+echo "export PATH=/usr/local/cuda-8.0/bin:$PATH" >> ~/.bashrc
+echo "export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH" >> ~/.bashrc
+```
+
+Verify that your driver was installed correctly:
+
+`cat /proc/driver/nvidia/version`
+
+Verify CUDA version
+
+`nvcc -v`
+
+Now at this point you can restart your Display Manager
+
+`sudo service lightdm start.`
+
+Now build and run a sample for testing:
+```
+cd /usr/local/cuda/sample/1_Utilities/deviceQuery
+sudo make
+./deviceQuery
+```
+
+If this works and shows a CUDA Capable device you are done!
