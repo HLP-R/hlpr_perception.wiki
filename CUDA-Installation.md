@@ -86,3 +86,5 @@ sudo make
 ```
 
 If this works and shows a CUDA Capable device you are done!
+
+(Largely sourced from [here](http://kislayabhi.github.io/Installing_CUDA_with_Ubuntu/))
