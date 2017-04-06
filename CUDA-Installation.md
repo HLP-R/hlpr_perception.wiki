@@ -32,7 +32,7 @@ echo "options nouveau modset=0" >> /etc/modprobe.d/blacklist-nouveau.conf
 
 Add this to your machine's driver list:
 
-`sudo update-initramfs -s`
+`sudo update-initramfs -u`
 
 **For all commands from this point forward we will be operating in a headless mode. Please print these instructions or pull them up on another machine**
 
