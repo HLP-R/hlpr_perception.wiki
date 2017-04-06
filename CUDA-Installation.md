@@ -41,7 +41,7 @@ Add this to your machine's driver list:
 Restart your computer. nothing should have changed, but the image of your login screen may look distorted with nouveau blacklisted and no current nVidia driver. Type `Alt`+`Ctrl`+`F1` to change to headless mode. You should be presented with a tty terminal. Login with your usual username and password, and then navigate to the directory we created.
 * Depending on the state of your drivers beforehand, booting to Ubuntu normally may result in a black screen. Do not fret, this is likely because at some other point you cleared out all of your backup graphics drivers. Restart your computer in Safe Mode, then type `mount -o rw,remount /`,  which will mount your file system, then switch to your user with `su <username>`, and then change directory to home. It is likely that if you require this step that you will not have any `lightdm` to turn off.
 
-`cd ~/Downlaods/nvidia_installers`
+`cd ~/Downloads/nvidia_installers`
 
 Turn off display manager:
 
