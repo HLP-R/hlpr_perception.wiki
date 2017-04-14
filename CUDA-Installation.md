@@ -73,7 +73,7 @@ Verify that your driver was installed correctly:
 
 Verify CUDA version
 
-`nvcc -v`
+`nvcc --version`
 
 Now at this point you can restart your Display Manager
 
