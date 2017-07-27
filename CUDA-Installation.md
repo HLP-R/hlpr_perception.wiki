@@ -14,15 +14,15 @@ Before we begin purge all drivers from your computer. This is important so as to
 
 Download new drivers by going to [the CUDA download area](https://developer.nvidia.com/cuda-downloads) and download the CUDA 8.0 '.run' drivers for Debian/Ubuntu. It should be of the style:
 
-`cuda_7.5.18_linux.run`
+`cuda_8.0.61_375.26_linux.run`
 
-***Note that from this point forward we will be operating on the assumption that the file is called `cuda_7.5.18_linux.run` with the understanding that you will fill in your own filename***
+***Note that from this point forward we will be operating on the assumption that the file is called `cuda_8.0.61_375.26_linux.run` with the understanding that you will fill in your own filename***
 
 Separately extract new CUDA and nVidia drivers:
 ```
 mkdir ~/Downloads/nvidia_installers;
 cd ~/Downloads
-./cuda_7.5.18_linux.run -extract=~/Downloads/nvidia_installers;
+./cuda_8.0.61_375.26_linux.run -extract=~/Downloads/nvidia_installers;
 ```
 
 "Blacklisting" the nouveau file will make it so that nothing goes unstable from its removal, but will never be used  while you have an nVidia driver. Create the file that will do this by creating a file called `/etc/modprobe.d/blacklist-nouveau.conf` and filling it with the two lines: `blacklist nouveau` and `option nouveau modset=0`. You can do this with the following commands:
