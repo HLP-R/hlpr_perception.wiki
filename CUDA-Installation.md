@@ -16,6 +16,8 @@ Download new drivers by going to [the CUDA download area](https://developer.nvid
 
 `cuda_7.5.18_linux.run`
 
+***Note that from this point forward we will be operating on the assumption that the file is called `cuda_7.5.18_linux.run` with the understanding that you will fill in your own filename***
+
 Separately extract new CUDA and nVidia drivers:
 ```
 mkdir ~/Downloads/nvidia_installers;
