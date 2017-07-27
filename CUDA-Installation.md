@@ -27,9 +27,11 @@ cd ~/Downloads
 
 "Blacklisting" the nouveau file will make it so that nothing goes unstable from its removal, but will never be used  while you have an nVidia driver. Create the file that will do this by creating a file called `/etc/modprobe.d/blacklist-nouveau.conf` and filling it with the two lines: `blacklist nouveau` and `option nouveau modset=0`. You can do this with the following commands:
 ```
-sudo cat /etc/modprobe.d/blacklist-nouveau.conf
+sudo -i
+> /etc/modprobe.d/blacklist-nouveau.conf
 echo "blacklist nouveau" >> /etc/modprobe.d/blacklist-nouveau.conf
 echo "options nouveau modset=0" >> /etc/modprobe.d/blacklist-nouveau.conf
+exit
 ```
 
 Add this to your machine's driver list:
