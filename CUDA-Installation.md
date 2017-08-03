@@ -92,4 +92,17 @@ sudo make
 
 If this works and shows a CUDA Capable device you are done!
 
-(Largely sourced from [here](http://kislayabhi.github.io/Installing_CUDA_with_Ubuntu/))
+# FAQ:
+
+"Ahhhh!! I broke everything! What happened?"
+
+As you may or may not know, both NVIDIA's graphics drivers and CUDA are _super_ guilty of causing this all of the time. If you are suffering from 
+ * Login Loop (where you try to log in and it either restarts you or redirects you back to the login screen)
+ * Black screen
+ * Errors when you try to use `apt` and other core functionality
+I would suggest checking out the links in the References section to see if they can be helpful to you. They have been to many of us. If you have your own specific error with a solution that specifically worked for you, please add it here! Don't forget to detail any differences in your setup from the standard HLP-R setup, as in if you are running 16.04 instead of 14.04
+
+# References:
+ * Excellent up-to-date overview of a bunch of errors: https://www.linkedin.com/pulse/installing-nvidia-cuda-80-ubuntu-1604-linux-gpu-new-victor
+ * Guide procedure largely sourced from: http://kislayabhi.github.io/Installing_CUDA_with_Ubuntu/
+ * Fixed one particularly nasty error (specifically using the `quirks-handler` in the first solution: https://askubuntu.com/questions/526571/apt-get-ends-up-with-errors-after-nvidia-331-installation 
