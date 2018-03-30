@@ -35,7 +35,7 @@ Welcome to the hlpr_perception wiki!
    - `roslaunch hlpr_segmentation pc_seg.launch` OR `roslaunch hlpr_nonplanar_segmentation nonplanar_seg.launch` OR `roslaunch hlpr_single_plane_segmentation hello_world.launch` (see below for how these packages differ from each other)
    
 8. In another window, launch the feature extraction node.
-   - `roslaunch hlpr_feature_extraction viz.launch` OR `roslaunch hlpr_nonplanar_feature_extraction nonplanar_ft_ex.launch` (see below for how these packages differ from each other)
+   - `roslaunch hlpr_feature_extraction viz.launch` OR `roslaunch hlpr_nonplanar_feature_extraction nonplanar_ft_ex.launch` (Current feature extraction files also launch segmentation nodes. So close the previously launched segmentation node. see below for how these packages differ from each other)
 
 **NOTE** - Make sure you launch the correct feature extraction node for the respective segmentation nodes. As of now, they do not work interchangeably. Look in the sections below for more information. 
 
