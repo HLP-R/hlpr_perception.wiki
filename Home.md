@@ -39,6 +39,8 @@ Welcome to the hlpr_perception wiki!
 
 **NOTE** - Make sure you launch the correct feature extraction node for the respective segmentation nodes. As of now, they do not work interchangeably. Look in the sections below for more information. 
 
+**NOTE** - If you run into Eigen errors while launching the segmentation nodes, follow the example [here](http://eigen.tuxfamily.org/dox-devel/group__TopicStructHavingEigenMembers.html#StructHavingEigenMembers_othersolutions) and insert `Eigen::DontAlign` at the appropriate places in the source code.
+
 # Perception Pipeline
 ![](https://github.com/HLP-R/hlpr_perception/blob/master/.pipeline.png?raw=true)
 
